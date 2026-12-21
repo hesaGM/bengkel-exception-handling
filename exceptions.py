@@ -37,3 +37,8 @@ class LayananError(BengkelException):
     """Exception untuk kesalahan terkait LAYANAN."""
     def __init__(self, pesan):
         super().__init__(f"[Error Layanan] {pesan}")
+
+class DatabaseError(BengkelException):
+    """Exception untuk kesalahan koneksi atau query database."""
+    def __init__(self, pesan):
+        super().__init__(f"[Error Database] {pesan}")
