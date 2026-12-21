@@ -1,3 +1,6 @@
+from exceptions import BisnisRuleError, LayananError
+from models.layanan import Layanan
+
 class DiskonMixin:
     """Mixin untuk menghitung diskon member 10%."""
     def hitung_diskon(self, total):
