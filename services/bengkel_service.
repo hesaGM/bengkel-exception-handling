@@ -1,0 +1,10 @@
+# ============================================================================
+# BAGIAN 2: ATURAN BISNIS YANG DIIDENTIFIKASI
+# ============================================================================
+# 4 Aturan bisnis yang dapat dilanggar:
+#
+# ATURAN 1: Nama pelanggan tidak boleh kosong
+# ATURAN 2: Harga layanan tidak boleh negatif
+# ATURAN 3: Plat nomor harus minimal 4 karakter
+# ATURAN 4: Satu mekanik maksimal menangani 3 Work Order aktif
+# ============================================================================
