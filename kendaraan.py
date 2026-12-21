@@ -1,4 +1,5 @@
-	from abc import ABC, abstractmethod
+from abc import ABC, abstractmethod
+from exceptions import DataTidakValidError
 
     def __eq__(self, other):
         if isinstance(other, Kendaraan):
